@@ -65,3 +65,7 @@ This is a private, undocumented API: it can change or disappear with any Xcode u
 - The route does not survive a reboot of the simulator.
 - Only booted simulators are touched. A simulator booted later, by Xcode for instance, is not muted until `sim-mute` runs again.
 - Not settled: an `AVPlayer` video was once seen never starting on a simulator routed to BlackHole 16ch, which made UI tests time out. Whether the route is the cause has not been established. If playback stalls in your tests, compare with `sim-mute --unmute`.
+
+## License
+
+MIT, see [LICENSE](LICENSE).
